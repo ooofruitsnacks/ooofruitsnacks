@@ -16,8 +16,8 @@
   <a href="https://matrix.to/#/%23button-pushers:matrix.org">
     <img src="https://img.shields.io/badge/Matrix-%40oooFruitSnacks-26A5E4?style=flat-square&logo=matrix&logoColor=white" />
   </a>
-  <a href="mailto:467487@pm.me">
-    <img src="https://img.shields.io/badge/Email-467487%40pm.me-111827?style=flat-square&logo=proton&logoColor=white" />
+  <a href="mailto:TheDon@a-creative.studio">
+    <img src="https://img.shields.io/badge/Email-TheDon%40acreative.studio-111827?style=flat-square&logo=proton&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=ooofruitsnacks&style=flat-square&color=2563EB" />
 </p>
